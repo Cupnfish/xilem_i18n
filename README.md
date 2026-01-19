@@ -5,6 +5,20 @@ Fluent-based i18n for Xilem apps. Works on wasm32 targets; filesystem locales an
 ## Status
 
 Community-maintained external crate. Intended to be merged upstream into Xilem; no published crate yet, with publishing under consideration later.
+Repository: https://github.com/Cupnfish/xilem_i18n
+
+## Install (git)
+
+Add to your `Cargo.toml` using the git source:
+
+```toml
+[dependencies]
+xilem_i18n = { git = "https://github.com/Cupnfish/xilem_i18n", branch = "main" }
+
+# Xilem dependencies (pick what you use)
+xilem = { git = "https://github.com/linebender/xilem", branch = "main", default-features = true }
+# xilem_web = { git = "https://github.com/linebender/xilem", branch = "main" }
+```
 
 ## Examples
 
