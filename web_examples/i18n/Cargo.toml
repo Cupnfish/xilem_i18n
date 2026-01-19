@@ -1,0 +1,19 @@
+[package]
+name = "i18n"
+license = "Apache-2.0"
+edition = "2024"
+rust-version = "1.88"
+
+[[bin]]
+name = "i18n"
+test = false
+doctest = false
+doc = false
+bench = false
+
+[dependencies]
+console_error_panic_hook = "0.1.7"
+wasm-bindgen = "0.2.106"
+web-sys = "0.3.83"
+xilem_web = { git = "https://github.com/linebender/xilem", branch = "main" }
+xilem_i18n = { path = "../.." }

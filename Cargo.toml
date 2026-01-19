@@ -1,0 +1,29 @@
+[package]
+name = "xilem_i18n"
+version = "0.4.0"
+description = "Fluent i18n integration for Xilem apps."
+authors = ["cupnfish <cupnfish@icloud.com>"]
+keywords = ["xilem", "i18n", "localization", "fluent"]
+categories = ["internationalization", "localization", "gui"]
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+readme = "README.md"
+
+[package.metadata.docs.rs]
+all-features = true
+# There are no platform specific docs.
+default-target = "x86_64-unknown-linux-gnu"
+targets = []
+
+[dependencies]
+xilem_core = { git = "https://github.com/linebender/xilem", branch = "main" }
+fluent = "0.17"
+thiserror = "2.0"
+unic-langid = { version = "0.9", features = ["macros"] }
+
+[dev-dependencies]
+xilem = { git = "https://github.com/linebender/xilem", branch = "main", default-features = true }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+walkdir = "2.5.0"
